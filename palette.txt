@@ -1,0 +1,7 @@
+Base Background (Dark Background): #0f172a (Very dark blue / Slate)
+
+Primary Text Color: #f8fafc (Soft white)
+
+Accent Color (Neon Blue/Cyan): #06b6d4 (Cyan) or #3b82f6 (Blue)
+
+Button or Hover Color: #6366f1 (Indigo)
